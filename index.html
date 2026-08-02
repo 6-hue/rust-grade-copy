@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rust Grade Copy — Elite Case</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1>🔧 RUST GRADE</h1>
+            <div id="userInfo">Игрок: <span id="username">Guest</span> | Scrap: <span id="scrapAmount">0</span></div>
+        </header>
+
+        <main>
+            <section id="inventory">
+                <h2>Инвентарь</h2>
+                <div id="itemsGrid"></div>
+            </section>
+
+            <section id="caseSection">
+                <h2>🎁 ЭЛИТНЫЙ ЯЩИК (стартовый)</h2>
+                <div id="caseDisplay">
+                    <div id="caseBox">📦</div>
+                    <button id="openCaseBtn">ОТКРЫТЬ ЯЩИК</button>
+                </div>
+                <div id="resultPopup" style="display:none;">
+                    <h3>Вы получили:</h3>
+                    <div id="rewardItem"></div>
+                    <button id="closePopup">Закрыть</button>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
